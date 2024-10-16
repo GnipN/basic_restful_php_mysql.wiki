@@ -1,5 +1,10 @@
 Welcome to the basic_restful_php_mysql wiki!
 
+Pre-required software:
+1. Docker for run server (PHP + MySQL)
+2. MySQL Client for create sample table in database
+3. Postman or curl for API call testing
+
 How to test this basic RESTful API with PHP and MySQL
 1. Create sample table in database with sql script in '/src/api/create_user_table.sql'
 2. Start server by 'docker-compose up --build'
